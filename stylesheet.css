@@ -215,9 +215,7 @@ table {
 }
 
 .paper-tight .journalname {
-  font-weight: bold;
   font-style: italic;
-  color: var(--accent);
 }
 
 @media (max-width: 700px) {

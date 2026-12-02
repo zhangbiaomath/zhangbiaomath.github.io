@@ -4,7 +4,7 @@
   var siteTitle = "Philip B. Zhang's Homepage";
   var navItems = [
     ["index.html", "Home"],
-    ["research.html", "Research"],
+    ["research.html", "Publications"],
     ["teaching.html", "Teaching"],
     ["chinese.html", "Chinese Version"]
   ];
